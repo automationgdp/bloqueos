@@ -1,0 +1,11 @@
+BLOQUEOS DE MANTENIMIENTO - Instalacion en hosting
+
+1. Sube bloqueos.php y habitaciones.xml a la MISMA carpeta de tu hosting (requiere PHP 8 o superior con la extension DOM, habitual en cualquier hosting).
+2. Da permiso de escritura a habitaciones.xml (en el gestor de archivos o por FTP: 664 o 666). Si el hosting no deja escribir, aplica el permiso tambien a la carpeta.
+3. Abre en el navegador: https://tudominio.com/carpeta/bloqueos.php
+   Vista calendario: https://tudominio.com/carpeta/bloqueos.php?vista=calendario
+
+Notas:
+- habitaciones.xml se entrega en estado cero (256 habitaciones, sin tareas ni fechas). Si se borra, la aplicacion lo vuelve a crear vacio.
+- Haz copias de seguridad de habitaciones.xml: es donde se guarda toda la informacion.
+- Se recomienda proteger el acceso (por ejemplo con contrasena del hosting / .htaccess), porque la aplicacion no tiene inicio de sesion.
